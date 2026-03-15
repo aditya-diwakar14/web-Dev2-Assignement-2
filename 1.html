@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Weather Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Async Weather Tracker</h1>
+        </header>
+        
+        <main class="main-content">
+            <div class="left-panel">
+                <!-- Search Form -->
+                <div class="card">
+                    <h2>Search City</h2>
+                    <form id="search-form">
+                        <input type="text" id="city-input" placeholder="Enter a city name" required>
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                
+                <!-- Search History -->
+                <div class="card">
+                    <h2>Search History</h2>
+                    <div id="history-container">
+                        <!-- History items will be injected here by JS -->
+                    </div>
+                </div>
+
+                <!-- Event Loop Console -->
+                <div class="card">
+                    <h2>Console - Event Loop</h2>
+                    <div id="console-log">
+                        <p>Search for a city to see the event loop in action.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <!-- Weather Information Display -->
+                <div class="card" id="weather-card">
+                    <h2>Weather Info</h2>
+                    <div id="weather-info">
+                        <p>Search for a city to get weather details.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
